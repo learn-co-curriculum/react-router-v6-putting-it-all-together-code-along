@@ -1,11 +1,12 @@
 import { useState } from "react"
-import { useOutletContext } from "react-router-dom"
+import { useNavigate,useOutletContext } from "react-router-dom"
 
 function BookstoreForm() {
   const [name, setName] = useState("")
   const [location, setLocation] = useState("")
   const { addBookstore } = useOutletContext()
-
+  const navigate = useNavigate()
+  
   const handleSubmit = (e) => {
     e.preventDefault()
     const newStore = { name, location, books: [] }

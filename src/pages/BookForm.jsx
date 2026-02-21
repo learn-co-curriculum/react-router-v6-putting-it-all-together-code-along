@@ -1,5 +1,5 @@
 import { useState } from "react"
-import { useOutletContext, useParams } from "react-router-dom"
+import { useNavigate, useOutletContext, useParams } from "react-router-dom"
 import { v4 as uuidv4 } from 'uuid'
 
 function BookForm() {
@@ -9,7 +9,7 @@ function BookForm() {
   
   const {id} = useParams()
   const {bookstores, updatedBookstore} = useOutletContext()
-  
+  const navigate = useNavigate()
   const bookstore = bookstores.find(store => store.id === id)
   
   if (!bookstore) { return <h2>Bookstore not found.</h2>}
