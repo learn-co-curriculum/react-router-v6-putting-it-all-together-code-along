@@ -1,4 +1,4 @@
-import { Outlet } from "react-router-dom"
+import { Outlet, Link } from "react-router-dom"
 
 function BookstoreCard() {
     const bookstores = null
@@ -20,7 +20,7 @@ function BookstoreCard() {
             </li>
           ))}
         </ul>
-        <a>Add New Book</a>
+        <Link to="books/new">Add New Book</Link>
       </div>
     )
 }
