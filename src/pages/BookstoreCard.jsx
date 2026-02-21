@@ -1,3 +1,5 @@
+import { Outlet } from "react-router-dom"
+
 function BookstoreCard() {
     const bookstores = null
     const id = null
